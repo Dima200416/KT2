@@ -1,0 +1,63 @@
+* { box-sizing: border-box; }
+    body {
+        background: #2e008b;
+        color: white;
+        font-family: 'Segoe UI';
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+/* Шапка */
+.header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 100px;
+}
+.header h1 { font-size: 72px; font-weight: 300; margin: 0; line-height: 1; }
+.user { display: flex; align-items: center; gap: 15px; font-size: 24px; }
+        
+/* Стили для контейнера*/
+.user-icon { 
+    width: 50px; 
+    height: 50px; 
+}
+        
+.user-icon img {
+    width: 100%;
+    height: 100%;
+}
+
+/* Контейнер */
+.start-screen {
+    display: flex;
+    gap: 80px;
+    margin-top: 80px;
+}
+
+/* Сетки */
+.grid { display: grid; gap: 10px; grid-template-rows: repeat(4, 160px); }
+.left-block { grid-template-columns: repeat(6, 160px); }
+.right-block { grid-template-columns: repeat(2, 160px); }
+
+/* Плитки */
+.tile { 
+    position: relative; 
+}
+        
+.tile img { 
+    top: 0; 
+    left: 0; 
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover; 
+}
+        
+.wide { grid-column: span 2; width: 330px; }
